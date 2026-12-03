@@ -1,5 +1,5 @@
 # EduPredict: Student Performance Prediction System
-
+demo : https://drive.google.com/file/d/15UQJyDrQRmuGkyhsiRGRHm54d5rD-Mwq/view?usp=sharing
 > An explainable machine learning system that predicts student outcomes and delivers personalized recommendations using the OULAD dataset.
 
 ---
